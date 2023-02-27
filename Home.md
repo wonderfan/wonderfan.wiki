@@ -1,1 +1,1 @@
-Welcome to the wonderfan wiki!
+Welcome to the Wonderfan wiki!
